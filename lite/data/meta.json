@@ -1,51 +1,50 @@
 {
- "generated_utc": "2026-12-06T04:32+00:00",
- "weather_run": "2026-12-06",
+ "generated_utc": "2026-12-07T16:33+00:00",
+ "weather_run": "2026-12-07",
  "model": "ecmwf_ifs",
  "days": [
   {
    "offset": 0,
-   "date": "2026-12-06",
-   "confidence": "high"
-  },
-  {
-   "offset": 1,
    "date": "2026-12-07",
    "confidence": "high"
   },
   {
-   "offset": 2,
+   "offset": 1,
    "date": "2026-12-08",
    "confidence": "high"
   },
   {
-   "offset": 3,
+   "offset": 2,
    "date": "2026-12-09",
-   "confidence": "medium"
+   "confidence": "high"
   },
   {
-   "offset": 4,
+   "offset": 3,
    "date": "2026-12-10",
    "confidence": "medium"
   },
   {
-   "offset": 5,
+   "offset": 4,
    "date": "2026-12-11",
-   "confidence": "low"
+   "confidence": "medium"
   },
   {
-   "offset": 6,
+   "offset": 5,
    "date": "2026-12-12",
    "confidence": "low"
   },
   {
-   "offset": 7,
+   "offset": 6,
    "date": "2026-12-13",
+   "confidence": "low"
+  },
+  {
+   "offset": 7,
+   "date": "2026-12-14",
    "confidence": "low"
   }
  ],
  "rain_days": [
-  "2026-11-07",
   "2026-11-08",
   "2026-11-09",
   "2026-11-10",
@@ -81,7 +80,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "public_hexagon_resolution": 7,
  "clock": {
